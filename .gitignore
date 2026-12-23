@@ -1,0 +1,14 @@
+# KiCad backups, caches, lock files and per-user settings
+*-backups/
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.bak
+fp-info-cache
+_autosave-*
+*.lck
+*~
+
+# Autorouter exchange files
+*.dsn
+*.ses

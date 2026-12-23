@@ -1,0 +1,2985 @@
+(kicad_sch (version 20230121) (generator eeschema)
+
+  (uuid 243da9f4-f440-519a-a5c3-a854cd760935)
+
+  (paper "A3")
+
+  (title_block
+    (title "Outputs and HMI")
+    (date "2026-12-23")
+    (rev "A")
+    (company "Magnetron Sputtering Controller")
+    (comment 1 "Concept design. Not for connection to a real machine without review.")
+  )
+
+  (lib_symbols
+    (symbol "Device:R" 
+      (pin_numbers hide) 
+      (pin_names 
+        (offset 0)) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "R" 
+        (at 2.032 0 90) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Value" "R" 
+        (at 0 0 90) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "" 
+        (at -1.778 0 90) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "~" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "R res resistor" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Resistor" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "R_*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "R_0_1" 
+        (rectangle 
+          (start -1.016 -2.54) 
+          (end 1.016 2.54) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none)))) 
+      (symbol "R_1_1" 
+        (pin passive line 
+          (at 0 3.81 270) 
+          (length 1.27) 
+          (name "~" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at 0 -3.81 90) 
+          (length 1.27) 
+          (name "~" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))))))
+    (symbol "power:GND" 
+      (power) 
+      (pin_names 
+        (offset 0)) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "#PWR" 
+        (at 0 -6.35 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Value" "GND" 
+        (at 0 -3.81 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "global power" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Power symbol creates a global label with name \"GND\" , ground" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "GND_0_1" 
+        (polyline 
+          (pts 
+            (xy 0 0) 
+            (xy 0 -1.27) 
+            (xy 1.27 -1.27) 
+            (xy 0 -2.54) 
+            (xy -1.27 -1.27) 
+            (xy 0 -1.27)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none)))) 
+      (symbol "GND_1_1" 
+        (pin power_in line 
+          (at 0 0 270) 
+          (length 0) hide 
+          (name "GND" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))))))
+    (symbol "Device:Q_NMOS_GSD" 
+      (pin_names 
+        (offset 0) hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "Q" 
+        (at 5.08 1.27 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) 
+          (justify left))) 
+      (property "Value" "Q_NMOS_GSD" 
+        (at 5.08 -1.27 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) 
+          (justify left))) 
+      (property "Footprint" "" 
+        (at 5.08 2.54 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "~" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "transistor NMOS N-MOS N-MOSFET" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "N-MOSFET transistor, gate/source/drain" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "Q_NMOS_GSD_0_1" 
+        (polyline 
+          (pts 
+            (xy 0.254 0) 
+            (xy -2.54 0)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 0.254 1.905) 
+            (xy 0.254 -1.905)) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 0.762 -1.27) 
+            (xy 0.762 -2.286)) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 0.762 0.508) 
+            (xy 0.762 -0.508)) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 0.762 2.286) 
+            (xy 0.762 1.27)) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 2.54 2.54) 
+            (xy 2.54 1.778)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 2.54 -2.54) 
+            (xy 2.54 0) 
+            (xy 0.762 0)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 0.762 -1.778) 
+            (xy 3.302 -1.778) 
+            (xy 3.302 1.778) 
+            (xy 0.762 1.778)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 1.016 0) 
+            (xy 2.032 0.381) 
+            (xy 2.032 -0.381) 
+            (xy 1.016 0)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type outline))) 
+        (polyline 
+          (pts 
+            (xy 2.794 0.508) 
+            (xy 2.921 0.381) 
+            (xy 3.683 0.381) 
+            (xy 3.81 0.254)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 3.302 0.381) 
+            (xy 2.921 -0.254) 
+            (xy 3.683 -0.254) 
+            (xy 3.302 0.381)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (circle 
+          (center 1.651 0) 
+          (radius 2.794) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (circle 
+          (center 2.54 -1.778) 
+          (radius 0.254) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type outline))) 
+        (circle 
+          (center 2.54 1.778) 
+          (radius 0.254) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type outline)))) 
+      (symbol "Q_NMOS_GSD_1_1" 
+        (pin input line 
+          (at -5.08 0 0) 
+          (length 2.54) 
+          (name "G" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at 2.54 -5.08 90) 
+          (length 2.54) 
+          (name "S" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at 2.54 5.08 270) 
+          (length 2.54) 
+          (name "D" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "3" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))))))
+    (symbol "Diode:SS14" 
+      (pin_numbers hide) 
+      (pin_names 
+        (offset 1.016) hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "D" 
+        (at 0 2.54 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Value" "SS14" 
+        (at 0 -2.54 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "Diode_SMD:D_SMA" 
+        (at 0 -4.445 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "https://www.vishay.com/docs/88746/ss12.pdf" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "diode Schottky" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "40V 1A Schottky Diode, SMA" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "D*SMA*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "SS14_0_1" 
+        (polyline 
+          (pts 
+            (xy 1.27 0) 
+            (xy -1.27 0)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 1.27 1.27) 
+            (xy 1.27 -1.27) 
+            (xy -1.27 0) 
+            (xy 1.27 1.27)) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -1.905 0.635) 
+            (xy -1.905 1.27) 
+            (xy -1.27 1.27) 
+            (xy -1.27 -1.27) 
+            (xy -0.635 -1.27) 
+            (xy -0.635 -0.635)) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none)))) 
+      (symbol "SS14_1_1" 
+        (pin passive line 
+          (at -3.81 0 0) 
+          (length 2.54) 
+          (name "K" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at 3.81 0 180) 
+          (length 2.54) 
+          (name "A" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))))))
+    (symbol "power:+24V" 
+      (power) 
+      (pin_names 
+        (offset 0)) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "#PWR" 
+        (at 0 -3.81 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Value" "+24V" 
+        (at 0 3.556 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "global power" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Power symbol creates a global label with name \"+24V\"" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "+24V_0_1" 
+        (polyline 
+          (pts 
+            (xy -0.762 1.27) 
+            (xy 0 2.54)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 0 0) 
+            (xy 0 2.54)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 0 2.54) 
+            (xy 0.762 1.27)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none)))) 
+      (symbol "+24V_1_1" 
+        (pin power_in line 
+          (at 0 0 90) 
+          (length 0) hide 
+          (name "+24V" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))))))
+    (symbol "Connector:Screw_Terminal_01x02" 
+      (pin_names 
+        (offset 1.016) hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "J" 
+        (at 0 2.54 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Value" "Screw_Terminal_01x02" 
+        (at 0 -5.08 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "~" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "screw terminal" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "TerminalBlock*:*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "Screw_Terminal_01x02_1_1" 
+        (rectangle 
+          (start -1.27 1.27) 
+          (end 1.27 -3.81) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type background))) 
+        (circle 
+          (center 0 -2.54) 
+          (radius 0.635) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -0.5334 -2.2098) 
+            (xy 0.3302 -3.048)) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -0.5334 0.3302) 
+            (xy 0.3302 -0.508)) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -0.3556 -2.032) 
+            (xy 0.508 -2.8702)) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -0.3556 0.508) 
+            (xy 0.508 -0.3302)) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (circle 
+          (center 0 0) 
+          (radius 0.635) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (pin passive line 
+          (at -5.08 0 0) 
+          (length 3.81) 
+          (name "Pin_1" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at -5.08 -2.54 0) 
+          (length 3.81) 
+          (name "Pin_2" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))))))
+    (symbol "Transistor_BJT:BC817" 
+      (pin_names 
+        (offset 0) hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "Q" 
+        (at 5.08 1.905 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) 
+          (justify left))) 
+      (property "Value" "BC817" 
+        (at 5.08 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) 
+          (justify left))) 
+      (property "Footprint" "Package_TO_SOT_SMD:SOT-23" 
+        (at 5.08 -1.905 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27) italic) 
+          (justify left) hide)) 
+      (property "Datasheet" "https://www.onsemi.com/pub/Collateral/BC818-D.pdf" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) 
+          (justify left) hide)) 
+      (property "ki_keywords" "NPN Transistor" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "0.8A Ic, 45V Vce, NPN Transistor, SOT-23" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "SOT?23*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "BC817_0_1" 
+        (polyline 
+          (pts 
+            (xy 0.635 0.635) 
+            (xy 2.54 2.54)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 0.635 -0.635) 
+            (xy 2.54 -2.54) 
+            (xy 2.54 -2.54)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 0.635 1.905) 
+            (xy 0.635 -1.905) 
+            (xy 0.635 -1.905)) 
+          (stroke 
+            (width 0.508) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 1.27 -1.778) 
+            (xy 1.778 -1.27) 
+            (xy 2.286 -2.286) 
+            (xy 1.27 -1.778) 
+            (xy 1.27 -1.778)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type outline))) 
+        (circle 
+          (center 1.27 0) 
+          (radius 2.8194) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none)))) 
+      (symbol "BC817_1_1" 
+        (pin input line 
+          (at -5.08 0 0) 
+          (length 5.715) 
+          (name "B" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at 2.54 -5.08 90) 
+          (length 2.54) 
+          (name "E" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at 2.54 5.08 270) 
+          (length 2.54) 
+          (name "C" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "3" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))))))
+    (symbol "Device:Buzzer" 
+      (pin_names 
+        (offset 0.0254) hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "BZ" 
+        (at 3.81 1.27 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) 
+          (justify left))) 
+      (property "Value" "Buzzer" 
+        (at 3.81 -1.27 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) 
+          (justify left))) 
+      (property "Footprint" "" 
+        (at -0.635 2.54 90) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "~" 
+        (at -0.635 2.54 90) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "quartz resonator ceramic" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Buzzer, polarized" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "*Buzzer*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "Buzzer_0_1" 
+        (arc 
+          (start 0 -3.175) 
+          (mid 3.1612 0) 
+          (end 0 3.175) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -1.651 1.905) 
+            (xy -1.143 1.905)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -1.397 2.159) 
+            (xy -1.397 1.651)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 0 3.175) 
+            (xy 0 -3.175)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none)))) 
+      (symbol "Buzzer_1_1" 
+        (pin passive line 
+          (at -2.54 2.54 0) 
+          (length 2.54) 
+          (name "+" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at -2.54 -2.54 0) 
+          (length 2.54) 
+          (name "-" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))))))
+    (symbol "power:+5V" 
+      (power) 
+      (pin_names 
+        (offset 0)) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "#PWR" 
+        (at 0 -3.81 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Value" "+5V" 
+        (at 0 3.556 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "global power" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Power symbol creates a global label with name \"+5V\"" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "+5V_0_1" 
+        (polyline 
+          (pts 
+            (xy -0.762 1.27) 
+            (xy 0 2.54)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 0 0) 
+            (xy 0 2.54)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 0 2.54) 
+            (xy 0.762 1.27)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none)))) 
+      (symbol "+5V_1_1" 
+        (pin power_in line 
+          (at 0 0 90) 
+          (length 0) hide 
+          (name "+5V" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))))))
+    (symbol "Diode:1N4148W" 
+      (pin_numbers hide) 
+      (pin_names hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "D" 
+        (at 0 2.54 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Value" "1N4148W" 
+        (at 0 -2.54 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "Diode_SMD:D_SOD-123" 
+        (at 0 -4.445 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Sim.Device" "D" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Sim.Pins" "1=K 2=A" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "diode" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "75V 0.15A Fast Switching Diode, SOD-123" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "D*SOD?123*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "1N4148W_0_1" 
+        (polyline 
+          (pts 
+            (xy -1.27 1.27) 
+            (xy -1.27 -1.27)) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 1.27 0) 
+            (xy -1.27 0)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 1.27 1.27) 
+            (xy 1.27 -1.27) 
+            (xy -1.27 0) 
+            (xy 1.27 1.27)) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none)))) 
+      (symbol "1N4148W_1_1" 
+        (pin passive line 
+          (at -3.81 0 0) 
+          (length 2.54) 
+          (name "K" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at 3.81 0 180) 
+          (length 2.54) 
+          (name "A" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))))))
+    (symbol "Relay:G5LE-1" 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "K" 
+        (at 11.43 3.81 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) 
+          (justify left))) 
+      (property "Value" "G5LE-1" 
+        (at 11.43 1.27 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) 
+          (justify left))) 
+      (property "Footprint" "Relay_THT:Relay_SPDT_Omron-G5LE-1" 
+        (at 11.43 -1.27 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) 
+          (justify left) hide)) 
+      (property "Datasheet" "http://www.omron.com/ecb/products/pdf/en-g5le.pdf" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "Miniature Single Pole Relay" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Omron G5LE relay, Miniature Single Pole, SPDT, 10A" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "Relay*SPDT*Omron*G5LE?1*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "G5LE-1_0_0" 
+        (polyline 
+          (pts 
+            (xy 7.62 5.08) 
+            (xy 7.62 2.54) 
+            (xy 6.985 3.175) 
+            (xy 7.62 3.81)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none)))) 
+      (symbol "G5LE-1_0_1" 
+        (rectangle 
+          (start -10.16 5.08) 
+          (end 10.16 -5.08) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type background))) 
+        (rectangle 
+          (start -8.255 1.905) 
+          (end -1.905 -1.905) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -7.62 -1.905) 
+            (xy -2.54 1.905)) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -5.08 -5.08) 
+            (xy -5.08 -1.905)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -5.08 5.08) 
+            (xy -5.08 1.905)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -1.905 0) 
+            (xy -1.27 0)) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -0.635 0) 
+            (xy 0 0)) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 0.635 0) 
+            (xy 1.27 0)) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 1.905 0) 
+            (xy 2.54 0)) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 3.175 0) 
+            (xy 3.81 0)) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 5.08 -2.54) 
+            (xy 3.175 3.81)) 
+          (stroke 
+            (width 0.508) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 5.08 -2.54) 
+            (xy 5.08 -5.08)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 2.54 5.08) 
+            (xy 2.54 2.54) 
+            (xy 3.175 3.175) 
+            (xy 2.54 3.81)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type outline)))) 
+      (symbol "G5LE-1_1_1" 
+        (pin passive line 
+          (at 5.08 -7.62 90) 
+          (length 2.54) 
+          (name "~" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at -5.08 -7.62 90) 
+          (length 2.54) 
+          (name "~" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at 7.62 7.62 270) 
+          (length 2.54) 
+          (name "~" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "3" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at 2.54 7.62 270) 
+          (length 2.54) 
+          (name "~" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "4" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at -5.08 7.62 270) 
+          (length 2.54) 
+          (name "~" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "5" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))))))
+    (symbol "Device:LED" 
+      (pin_numbers hide) 
+      (pin_names 
+        (offset 1.016) hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "D" 
+        (at 0 2.54 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Value" "LED" 
+        (at 0 -2.54 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "~" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "LED diode" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Light emitting diode" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "LED_0_1" 
+        (polyline 
+          (pts 
+            (xy -1.27 -1.27) 
+            (xy -1.27 1.27)) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -1.27 0) 
+            (xy 1.27 0)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 1.27 -1.27) 
+            (xy 1.27 1.27) 
+            (xy -1.27 0) 
+            (xy 1.27 -1.27)) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -3.048 -0.762) 
+            (xy -4.572 -2.286) 
+            (xy -3.81 -2.286) 
+            (xy -4.572 -2.286) 
+            (xy -4.572 -1.524)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -1.778 -0.762) 
+            (xy -3.302 -2.286) 
+            (xy -2.54 -2.286) 
+            (xy -3.302 -2.286) 
+            (xy -3.302 -1.524)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none)))) 
+      (symbol "LED_1_1" 
+        (pin passive line 
+          (at -3.81 0 0) 
+          (length 2.54) 
+          (name "K" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at 3.81 0 180) 
+          (length 2.54) 
+          (name "A" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))))))
+    (symbol "power:+3.3V" 
+      (power) 
+      (pin_names 
+        (offset 0)) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "#PWR" 
+        (at 0 -3.81 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Value" "+3.3V" 
+        (at 0 3.556 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "global power" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Power symbol creates a global label with name \"+3.3V\"" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "+3.3V_0_1" 
+        (polyline 
+          (pts 
+            (xy -0.762 1.27) 
+            (xy 0 2.54)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 0 0) 
+            (xy 0 2.54)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 0 2.54) 
+            (xy 0.762 1.27)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none)))) 
+      (symbol "+3.3V_1_1" 
+        (pin power_in line 
+          (at 0 0 90) 
+          (length 0) hide 
+          (name "+3.3V" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))))))
+    (symbol "Device:C" 
+      (pin_numbers hide) 
+      (pin_names 
+        (offset 0.254)) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "C" 
+        (at 0.635 2.54 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) 
+          (justify left))) 
+      (property "Value" "C" 
+        (at 0.635 -2.54 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) 
+          (justify left))) 
+      (property "Footprint" "" 
+        (at 0.9652 -3.81 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "~" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "cap capacitor" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Unpolarized capacitor" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "C_*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "C_0_1" 
+        (polyline 
+          (pts 
+            (xy -2.032 -0.762) 
+            (xy 2.032 -0.762)) 
+          (stroke 
+            (width 0.508) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -2.032 0.762) 
+            (xy 2.032 0.762)) 
+          (stroke 
+            (width 0.508) 
+            (type default)) 
+          (fill 
+            (type none)))) 
+      (symbol "C_1_1" 
+        (pin passive line 
+          (at 0 3.81 270) 
+          (length 2.794) 
+          (name "~" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at 0 -3.81 90) 
+          (length 2.794) 
+          (name "~" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))))))
+    (symbol "Switch:SW_Push" 
+      (pin_numbers hide) 
+      (pin_names 
+        (offset 1.016) hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "SW" 
+        (at 1.27 2.54 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) 
+          (justify left))) 
+      (property "Value" "SW_Push" 
+        (at 0 -1.524 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "" 
+        (at 0 5.08 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "~" 
+        (at 0 5.08 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "switch normally-open pushbutton push-button" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Push button switch, generic, two pins" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "SW_Push_0_1" 
+        (circle 
+          (center -2.032 0) 
+          (radius 0.508) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 0 1.27) 
+            (xy 0 3.048)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 2.54 1.27) 
+            (xy -2.54 1.27)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (circle 
+          (center 2.032 0) 
+          (radius 0.508) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (pin passive line 
+          (at -5.08 0 0) 
+          (length 2.54) 
+          (name "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at 5.08 0 180) 
+          (length 2.54) 
+          (name "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))))))
+    (symbol "Connector_Generic:Conn_01x04" 
+      (pin_names 
+        (offset 1.016) hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "J" 
+        (at 0 5.08 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Value" "Conn_01x04" 
+        (at 0 -7.62 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "~" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "connector" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "Connector*:*_1x??_*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "Conn_01x04_1_1" 
+        (rectangle 
+          (start -1.27 -4.953) 
+          (end 0 -5.207) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (rectangle 
+          (start -1.27 -2.413) 
+          (end 0 -2.667) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (rectangle 
+          (start -1.27 0.127) 
+          (end 0 -0.127) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (rectangle 
+          (start -1.27 2.667) 
+          (end 0 2.413) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (rectangle 
+          (start -1.27 3.81) 
+          (end 1.27 -6.35) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type background))) 
+        (pin passive line 
+          (at -5.08 2.54 0) 
+          (length 3.81) 
+          (name "Pin_1" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at -5.08 0 0) 
+          (length 3.81) 
+          (name "Pin_2" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at -5.08 -2.54 0) 
+          (length 3.81) 
+          (name "Pin_3" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "3" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at -5.08 -5.08 0) 
+          (length 3.81) 
+          (name "Pin_4" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "4" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))))))
+    (symbol "Mechanical:MountingHole" 
+      (pin_names 
+        (offset 1.016)) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "H" 
+        (at 0 5.08 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Value" "MountingHole" 
+        (at 0 3.175 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "~" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "mounting hole" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Mounting Hole without connection" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "MountingHole*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "MountingHole_0_1" 
+        (circle 
+          (center 0 0) 
+          (radius 1.27) 
+          (stroke 
+            (width 1.27) 
+            (type default)) 
+          (fill 
+            (type none)))))
+  )
+
+  (junction (at 50.8 53.34) (diameter 0) (color 0 0 0 0) (uuid db246de7-b38c-555c-8651-e0bdbafa4a4e))
+  (junction (at 50.8 111.76) (diameter 0) (color 0 0 0 0) (uuid 72bdba93-38d9-572c-afc2-59d88b4f20c3))
+  (junction (at 50.8 170.18) (diameter 0) (color 0 0 0 0) (uuid 6529f5ff-3652-55c9-82e8-e4f79eae305f))
+  (junction (at 50.8 228.6) (diameter 0) (color 0 0 0 0) (uuid 450f68f5-0807-5802-91ca-6ffd686c4f2e))
+  (junction (at 68.58 207.01) (diameter 0) (color 0 0 0 0) (uuid 20eeed4d-bc8c-5fd6-a118-f84e085c40b7))
+  (junction (at 68.58 214.63) (diameter 0) (color 0 0 0 0) (uuid c9a63997-4d43-5de2-acbd-a0fe806ca91f))
+  (junction (at 78.74 33.02) (diameter 0) (color 0 0 0 0) (uuid e3d67bb4-96b1-51f9-86b1-d5663552fc0e))
+  (junction (at 78.74 43.18) (diameter 0) (color 0 0 0 0) (uuid d73dcbf2-c53c-588c-9b36-1e341a98e4ac))
+  (junction (at 78.74 91.44) (diameter 0) (color 0 0 0 0) (uuid a75422f7-0f34-5357-894c-d415fb82382f))
+  (junction (at 78.74 101.6) (diameter 0) (color 0 0 0 0) (uuid bc429317-5df3-594f-9623-882cf477e9f1))
+  (junction (at 78.74 149.86) (diameter 0) (color 0 0 0 0) (uuid 5513b32d-14e2-597e-a722-5c67bd382e41))
+  (junction (at 78.74 160.02) (diameter 0) (color 0 0 0 0) (uuid 811e40fb-685f-5777-880e-7ea8f8007aa1))
+  (junction (at 236.22 170.18) (diameter 0) (color 0 0 0 0) (uuid 85b31d15-3dd8-5c8c-b3ec-064dee73cf8c))
+  (junction (at 241.3 63.5) (diameter 0) (color 0 0 0 0) (uuid e4dadc95-961a-5567-b5a4-934e53ba9ffc))
+  (junction (at 246.38 170.18) (diameter 0) (color 0 0 0 0) (uuid cdb2f6f7-42d0-5105-a0d5-a79eb87eade9))
+  (junction (at 264.16 34.29) (diameter 0) (color 0 0 0 0) (uuid 74c670f5-f35e-5e5e-8b48-a554a566530c))
+  (junction (at 264.16 53.34) (diameter 0) (color 0 0 0 0) (uuid dd061b9e-bf53-5b27-813c-d5924d2462e8))
+  (wire (pts (xy 27.94 53.34) (xy 36.83 53.34)) (stroke (width 0) (type default)) (uuid 6e9b7b69-9cc3-5f67-ab74-bc0f07a116ec))
+  (wire (pts (xy 27.94 111.76) (xy 36.83 111.76)) (stroke (width 0) (type default)) (uuid 07ebe90c-ea77-5365-9cda-fcf3de63a1aa))
+  (wire (pts (xy 27.94 170.18) (xy 36.83 170.18)) (stroke (width 0) (type default)) (uuid 78f576c2-43f5-5484-813c-085bd6c4b4eb))
+  (wire (pts (xy 27.94 228.6) (xy 36.83 228.6)) (stroke (width 0) (type default)) (uuid 3d911e0c-90e4-537b-b50e-452621c81b55))
+  (wire (pts (xy 44.45 53.34) (xy 50.8 53.34)) (stroke (width 0) (type default)) (uuid c57b9d77-2585-522d-b9eb-db32eb69de5a))
+  (wire (pts (xy 44.45 111.76) (xy 50.8 111.76)) (stroke (width 0) (type default)) (uuid b3367c94-45a8-5e87-a24d-d85c1bc59d83))
+  (wire (pts (xy 44.45 170.18) (xy 50.8 170.18)) (stroke (width 0) (type default)) (uuid b0d9d8b0-d0ef-5b7e-a977-4090e5eb938f))
+  (wire (pts (xy 44.45 228.6) (xy 50.8 228.6)) (stroke (width 0) (type default)) (uuid ccb87d8b-5d6e-577c-b07f-ad98c01ce92e))
+  (wire (pts (xy 50.8 53.34) (xy 50.8 55.88)) (stroke (width 0) (type default)) (uuid 11d0f670-3728-591a-a8c6-12fbfb62609e))
+  (wire (pts (xy 50.8 53.34) (xy 60.96 53.34)) (stroke (width 0) (type default)) (uuid 0bc835e5-b7b7-5f99-8fd4-830fc892c53c))
+  (wire (pts (xy 50.8 111.76) (xy 50.8 114.3)) (stroke (width 0) (type default)) (uuid b6b1e61f-765f-56e8-be5e-f3789af3a79a))
+  (wire (pts (xy 50.8 111.76) (xy 60.96 111.76)) (stroke (width 0) (type default)) (uuid 138860f6-d867-5e4d-aad4-89400763fa04))
+  (wire (pts (xy 50.8 170.18) (xy 50.8 172.72)) (stroke (width 0) (type default)) (uuid 0eba52a3-15e7-5c06-8a27-b198d19238a3))
+  (wire (pts (xy 50.8 170.18) (xy 60.96 170.18)) (stroke (width 0) (type default)) (uuid d793a67a-81b2-5fa4-a0a2-310ef2176287))
+  (wire (pts (xy 50.8 228.6) (xy 50.8 231.14)) (stroke (width 0) (type default)) (uuid 67968e3d-c4aa-5ed2-bffd-950d86e807c1))
+  (wire (pts (xy 50.8 228.6) (xy 60.96 228.6)) (stroke (width 0) (type default)) (uuid 49578890-1db4-5097-aa50-e8d33eca7c3a))
+  (wire (pts (xy 53.34 207.01) (xy 68.58 207.01)) (stroke (width 0) (type default)) (uuid 0dd7e2ea-b6ac-5a0f-8d1e-4d0f2e1c43e8))
+  (wire (pts (xy 53.34 214.63) (xy 68.58 214.63)) (stroke (width 0) (type default)) (uuid 4a951f9e-6198-5cec-89dd-8a5f7ae8e720))
+  (wire (pts (xy 68.58 43.18) (xy 68.58 48.26)) (stroke (width 0) (type default)) (uuid 178e1fed-e4fc-5a30-bb82-da71bc6d0ac0))
+  (wire (pts (xy 68.58 43.18) (xy 78.74 43.18)) (stroke (width 0) (type default)) (uuid 7d9cdd37-287e-5942-98eb-2a75bd93543c))
+  (wire (pts (xy 68.58 58.42) (xy 68.58 63.5)) (stroke (width 0) (type default)) (uuid eba20ccf-02f0-5f22-9a8e-e85917a81bae))
+  (wire (pts (xy 68.58 101.6) (xy 68.58 106.68)) (stroke (width 0) (type default)) (uuid 53585720-730c-57b6-8e77-f261b5b917dd))
+  (wire (pts (xy 68.58 101.6) (xy 78.74 101.6)) (stroke (width 0) (type default)) (uuid 95d888bb-f5eb-5b9e-bb87-00482e38e015))
+  (wire (pts (xy 68.58 116.84) (xy 68.58 121.92)) (stroke (width 0) (type default)) (uuid e5974695-3db4-5a15-b52b-4df56c3349f1))
+  (wire (pts (xy 68.58 160.02) (xy 68.58 165.1)) (stroke (width 0) (type default)) (uuid bdfd398f-b399-5e8a-a13b-8a3f0ed7ec60))
+  (wire (pts (xy 68.58 160.02) (xy 78.74 160.02)) (stroke (width 0) (type default)) (uuid b1d7be05-d9d6-5ab5-a1ae-63911d6a89cc))
+  (wire (pts (xy 68.58 175.26) (xy 68.58 180.34)) (stroke (width 0) (type default)) (uuid a34bf3c7-bec3-5752-bb72-38d11af51b36))
+  (wire (pts (xy 68.58 204.47) (xy 68.58 207.01)) (stroke (width 0) (type default)) (uuid ac133773-d94d-5dd5-b599-3e4d47af0e58))
+  (wire (pts (xy 68.58 207.01) (xy 68.58 208.28)) (stroke (width 0) (type default)) (uuid 5284d1b6-208e-5bdd-a5ee-aac8a9d57681))
+  (wire (pts (xy 68.58 208.28) (xy 78.74 208.28)) (stroke (width 0) (type default)) (uuid 275922bc-68e2-5227-9227-7705dcd942ca))
+  (wire (pts (xy 68.58 213.36) (xy 68.58 214.63)) (stroke (width 0) (type default)) (uuid 3ec34399-7de0-5714-9d98-5784fd29cd11))
+  (wire (pts (xy 68.58 213.36) (xy 78.74 213.36)) (stroke (width 0) (type default)) (uuid 046ebe92-f89a-56a5-ac5e-c4b4a7d3e33f))
+  (wire (pts (xy 68.58 214.63) (xy 68.58 223.52)) (stroke (width 0) (type default)) (uuid c5c699a4-a871-523e-b69a-454df004b714))
+  (wire (pts (xy 68.58 233.68) (xy 68.58 238.76)) (stroke (width 0) (type default)) (uuid b3adc991-d237-5736-99da-674ea96fab6a))
+  (wire (pts (xy 78.74 30.48) (xy 78.74 33.02)) (stroke (width 0) (type default)) (uuid 4094a363-e642-5421-9a82-4a04b3af3d3f))
+  (wire (pts (xy 78.74 33.02) (xy 78.74 34.29)) (stroke (width 0) (type default)) (uuid 1717708d-701c-5edd-b775-a95c377665d2))
+  (wire (pts (xy 78.74 33.02) (xy 93.98 33.02)) (stroke (width 0) (type default)) (uuid f481890f-cf4a-55a0-b950-493fe19753cc))
+  (wire (pts (xy 78.74 41.91) (xy 78.74 43.18)) (stroke (width 0) (type default)) (uuid 67631afa-bbe3-5207-93cc-ba455d8bf806))
+  (wire (pts (xy 78.74 43.18) (xy 93.98 43.18)) (stroke (width 0) (type default)) (uuid 9829a13d-1d04-5cb6-8f36-c7c78c877f90))
+  (wire (pts (xy 78.74 88.9) (xy 78.74 91.44)) (stroke (width 0) (type default)) (uuid 032aed0d-8ef6-5a90-a4a9-59a168f1644b))
+  (wire (pts (xy 78.74 91.44) (xy 78.74 92.71)) (stroke (width 0) (type default)) (uuid 0b2ac4b0-61a7-5c6f-bc27-6b678c336f36))
+  (wire (pts (xy 78.74 91.44) (xy 93.98 91.44)) (stroke (width 0) (type default)) (uuid 977c8798-72fe-58cb-a0f7-257d6c460d1c))
+  (wire (pts (xy 78.74 100.33) (xy 78.74 101.6)) (stroke (width 0) (type default)) (uuid bf182523-77fb-5693-b3f5-2206cc81e38c))
+  (wire (pts (xy 78.74 101.6) (xy 93.98 101.6)) (stroke (width 0) (type default)) (uuid eb822f08-dfb8-500b-a6e2-2d11cf56a730))
+  (wire (pts (xy 78.74 147.32) (xy 78.74 149.86)) (stroke (width 0) (type default)) (uuid 201a6472-fe01-5f1f-9d7d-ebbc97341a78))
+  (wire (pts (xy 78.74 149.86) (xy 78.74 151.13)) (stroke (width 0) (type default)) (uuid 166b5675-1d5d-5373-8631-3f5955041289))
+  (wire (pts (xy 78.74 149.86) (xy 93.98 149.86)) (stroke (width 0) (type default)) (uuid 2b8552c6-d1ee-5031-9f9f-51211d7cfcf9))
+  (wire (pts (xy 78.74 158.75) (xy 78.74 160.02)) (stroke (width 0) (type default)) (uuid 42a499b7-db33-53a3-a5dc-7d7d67c0ecdb))
+  (wire (pts (xy 78.74 160.02) (xy 93.98 160.02)) (stroke (width 0) (type default)) (uuid 2d97a8de-1589-5f33-9087-c673ef7af55a))
+  (wire (pts (xy 93.98 33.02) (xy 93.98 36.83)) (stroke (width 0) (type default)) (uuid bbde81fd-762e-5d55-bb5f-4e759224d8d6))
+  (wire (pts (xy 93.98 36.83) (xy 99.06 36.83)) (stroke (width 0) (type default)) (uuid 82f4d841-5a7a-55d8-9cd5-ad1e1dd6dfff))
+  (wire (pts (xy 93.98 39.37) (xy 93.98 43.18)) (stroke (width 0) (type default)) (uuid 81a25d4c-0bd8-5592-a1a9-763642386fd3))
+  (wire (pts (xy 93.98 39.37) (xy 99.06 39.37)) (stroke (width 0) (type default)) (uuid 148c1274-3aaa-57f3-9f69-5c5d5cb98cb9))
+  (wire (pts (xy 93.98 91.44) (xy 93.98 95.25)) (stroke (width 0) (type default)) (uuid e87c9c5d-2453-5491-a022-bcd59f54132b))
+  (wire (pts (xy 93.98 95.25) (xy 99.06 95.25)) (stroke (width 0) (type default)) (uuid affa8d58-7aff-5137-9d4e-e4165d5e33fb))
+  (wire (pts (xy 93.98 97.79) (xy 93.98 101.6)) (stroke (width 0) (type default)) (uuid bfd0dac9-c191-527f-951a-25cf59d84889))
+  (wire (pts (xy 93.98 97.79) (xy 99.06 97.79)) (stroke (width 0) (type default)) (uuid dae7d1f2-6f38-5083-91b4-22df481bb667))
+  (wire (pts (xy 93.98 149.86) (xy 93.98 153.67)) (stroke (width 0) (type default)) (uuid fef02ef5-5991-5eda-88c4-bb86b8f2bb72))
+  (wire (pts (xy 93.98 153.67) (xy 99.06 153.67)) (stroke (width 0) (type default)) (uuid 121e4f0e-a3c0-5d16-9ca5-494f61054c9e))
+  (wire (pts (xy 93.98 156.21) (xy 93.98 160.02)) (stroke (width 0) (type default)) (uuid dcbd2cf1-80e7-5840-9140-807d9dbb60dd))
+  (wire (pts (xy 93.98 156.21) (xy 99.06 156.21)) (stroke (width 0) (type default)) (uuid 19e3cd40-85ae-51a3-b35e-272f0bbaa70e))
+  (wire (pts (xy 218.44 63.5) (xy 227.33 63.5)) (stroke (width 0) (type default)) (uuid 9806bc15-6051-5ca8-a6d1-3f74997da1df))
+  (wire (pts (xy 223.52 106.68) (xy 234.95 106.68)) (stroke (width 0) (type default)) (uuid 96bedcf0-fcea-5e04-899b-1452315d6f04))
+  (wire (pts (xy 223.52 120.65) (xy 234.95 120.65)) (stroke (width 0) (type default)) (uuid a99b5e7f-b627-5737-811e-f3c05fc2a453))
+  (wire (pts (xy 223.52 134.62) (xy 234.95 134.62)) (stroke (width 0) (type default)) (uuid 762c5599-1c2d-5de8-8528-72dedc9f3b7d))
+  (wire (pts (xy 223.52 170.18) (xy 236.22 170.18)) (stroke (width 0) (type default)) (uuid b31adcfc-02ba-52d0-bd6a-8907d040f3cf))
+  (wire (pts (xy 223.52 210.82) (xy 264.16 210.82)) (stroke (width 0) (type default)) (uuid f9f199ed-12fc-5478-8cc5-e6ca65016102))
+  (wire (pts (xy 223.52 213.36) (xy 264.16 213.36)) (stroke (width 0) (type default)) (uuid 5b3ddb61-a9d4-5fbe-bd68-9846277d1b9b))
+  (wire (pts (xy 234.95 63.5) (xy 241.3 63.5)) (stroke (width 0) (type default)) (uuid d5b9a9af-a27d-575b-847d-7b6f98a53e30))
+  (wire (pts (xy 236.22 167.64) (xy 236.22 170.18)) (stroke (width 0) (type default)) (uuid 4e983637-0b86-5249-a196-edf23c28efef))
+  (wire (pts (xy 236.22 170.18) (xy 246.38 170.18)) (stroke (width 0) (type default)) (uuid f6aeed3b-701e-5a31-8037-6b2ed88d8d3a))
+  (wire (pts (xy 241.3 34.29) (xy 264.16 34.29)) (stroke (width 0) (type default)) (uuid e79ef790-21c2-5dc4-83cd-b7f080d74110))
+  (wire (pts (xy 241.3 63.5) (xy 241.3 66.04)) (stroke (width 0) (type default)) (uuid 13341b0b-a6a6-5855-a75b-c8404a28097a))
+  (wire (pts (xy 241.3 63.5) (xy 251.46 63.5)) (stroke (width 0) (type default)) (uuid 84a69830-f6b9-55aa-b46a-c9b2b5fe8e74))
+  (wire (pts (xy 242.57 106.68) (xy 252.73 106.68)) (stroke (width 0) (type default)) (uuid 14373956-ace1-5194-8c4b-e245b86a3d9d))
+  (wire (pts (xy 242.57 120.65) (xy 252.73 120.65)) (stroke (width 0) (type default)) (uuid f4d1d6d3-73b8-5989-a4e8-ffcef09a87ec))
+  (wire (pts (xy 242.57 134.62) (xy 252.73 134.62)) (stroke (width 0) (type default)) (uuid 59bc41be-29b2-54d1-bb83-aa92b52bf87f))
+  (wire (pts (xy 246.38 170.18) (xy 246.38 172.72)) (stroke (width 0) (type default)) (uuid 595069d6-f9e1-50b3-8305-3bcf5ff41513))
+  (wire (pts (xy 246.38 170.18) (xy 266.7 170.18)) (stroke (width 0) (type default)) (uuid 3d559d49-e13a-55b6-9e91-4edb403532a5))
+  (wire (pts (xy 254 207.01) (xy 254 208.28)) (stroke (width 0) (type default)) (uuid 690e71ba-dd3b-59a2-a2b2-ebf804868900))
+  (wire (pts (xy 254 208.28) (xy 264.16 208.28)) (stroke (width 0) (type default)) (uuid f3b27eef-7287-55f0-9f23-ff2af82ada34))
+  (wire (pts (xy 254 215.9) (xy 254 218.44)) (stroke (width 0) (type default)) (uuid 6deeab56-32bb-54f1-a2d4-2be52ba680eb))
+  (wire (pts (xy 254 215.9) (xy 264.16 215.9)) (stroke (width 0) (type default)) (uuid ecbfc1e5-5f73-54d0-a9c4-3a40c501dc58))
+  (wire (pts (xy 259.08 53.34) (xy 259.08 58.42)) (stroke (width 0) (type default)) (uuid 0d3ccaeb-7e61-560b-9dd9-b844cc1385d6))
+  (wire (pts (xy 259.08 53.34) (xy 264.16 53.34)) (stroke (width 0) (type default)) (uuid e44aa1c9-4917-56dd-addd-e157b676ed14))
+  (wire (pts (xy 259.08 68.58) (xy 259.08 73.66)) (stroke (width 0) (type default)) (uuid 0589a73a-455b-572e-b525-3f332e72618a))
+  (wire (pts (xy 260.35 106.68) (xy 269.24 106.68)) (stroke (width 0) (type default)) (uuid 92e13d31-58ea-5112-8ea9-04a1b182c718))
+  (wire (pts (xy 260.35 120.65) (xy 269.24 120.65)) (stroke (width 0) (type default)) (uuid 1fc7374a-0ff5-5994-97fe-368bf81cc9b6))
+  (wire (pts (xy 260.35 134.62) (xy 269.24 134.62)) (stroke (width 0) (type default)) (uuid b389f16c-eab3-5e00-a929-3ee8f4110ae3))
+  (wire (pts (xy 264.16 34.29) (xy 264.16 40.64)) (stroke (width 0) (type default)) (uuid e38324c0-aae5-5d49-9e01-11da9f59242e))
+  (wire (pts (xy 264.16 34.29) (xy 279.4 34.29)) (stroke (width 0) (type default)) (uuid 9b3a6cfe-c80c-5708-a9fe-40a19e8109c3))
+  (wire (pts (xy 264.16 48.26) (xy 264.16 53.34)) (stroke (width 0) (type default)) (uuid 11187f30-acb8-53da-82c1-a1f39c806bed))
+  (wire (pts (xy 264.16 53.34) (xy 279.4 53.34)) (stroke (width 0) (type default)) (uuid 81fe730a-99bc-5237-822b-a0d806bf8c5f))
+  (wire (pts (xy 266.7 170.18) (xy 266.7 171.45)) (stroke (width 0) (type default)) (uuid 3f76ece7-3332-5a43-a5ac-5f3b039fdbd8))
+  (wire (pts (xy 269.24 106.68) (xy 269.24 107.95)) (stroke (width 0) (type default)) (uuid 4d432507-b084-54eb-8c1b-5aee4be231a5))
+  (wire (pts (xy 269.24 120.65) (xy 269.24 121.92)) (stroke (width 0) (type default)) (uuid bb0ea36f-763e-56a7-acb0-8e3cacce177f))
+  (wire (pts (xy 269.24 134.62) (xy 269.24 135.89)) (stroke (width 0) (type default)) (uuid 2adbc039-b20d-577c-aeee-eb998314fd4d))
+  (wire (pts (xy 279.4 34.29) (xy 279.4 38.1)) (stroke (width 0) (type default)) (uuid 909a5d6a-d0b0-5e57-996f-5bf2a6563b97))
+  (wire (pts (xy 289.56 53.34) (xy 289.56 55.88)) (stroke (width 0) (type default)) (uuid 32855866-5da0-5c0e-9699-e65055d2df3a))
+  (wire (pts (xy 289.56 55.88) (xy 317.5 55.88)) (stroke (width 0) (type default)) (uuid 3da02c07-f5eb-53a7-95a8-3f6b28121ed3))
+  (wire (pts (xy 292.1 35.56) (xy 292.1 38.1)) (stroke (width 0) (type default)) (uuid f6366e78-c145-5c57-ac3b-33e2870eb35d))
+  (wire (pts (xy 292.1 35.56) (xy 317.5 35.56)) (stroke (width 0) (type default)) (uuid 04783897-98bc-53b7-876c-c709700e0504))
+  (wire (pts (xy 317.5 35.56) (xy 317.5 44.45)) (stroke (width 0) (type default)) (uuid 34724685-f334-5155-a26e-c7d49ab18037))
+  (wire (pts (xy 317.5 44.45) (xy 322.58 44.45)) (stroke (width 0) (type default)) (uuid fabd51a0-06d9-5c6f-bc60-4abf7e8c9f0b))
+  (wire (pts (xy 317.5 46.99) (xy 317.5 55.88)) (stroke (width 0) (type default)) (uuid 33d4eeed-0339-5073-a59b-e2d485a9d407))
+  (wire (pts (xy 317.5 46.99) (xy 322.58 46.99)) (stroke (width 0) (type default)) (uuid da85e0f0-c603-5cff-bc4e-2469e7589a7b))
+  (text "GAS VALVE (24 V)" (at 17.78 22.86 0)
+    (effects (font (size 2 2) (thickness 0.32) bold) (justify left bottom))
+    (uuid 2a3ccba8-6580-51fd-a568-0b8cf72eae52))
+  (text "Low-side switch, SS14 flyback diode" (at 17.78 26.035 0)
+    (effects (font (size 1.6 1.6)) (justify left bottom))
+    (uuid b4761e87-9f8c-5a83-a307-6d67ce70e513))
+  (hierarchical_label "GAS_VALVE" (shape input) (at 27.94 53.34 180)
+    (effects (font (size 1.27 1.27)) (justify right))
+    (uuid d68e4159-a376-5c57-ada3-4d22cc16f70e))
+  (symbol (lib_id "Device:R") (at 40.64 53.34 90) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid cd20f64a-143c-54a0-8dd2-09c4e30e9fe1)
+    (property "Reference" "R47" (at 40.64 48.768 90)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "100" (at 40.64 50.927 90)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 40.64 53.34 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 40.64 53.34 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 1214ba86-8101-5042-99e6-49f73caa5f5b))
+    (pin "2" (uuid f6a3f0f6-71bb-5328-b7b8-e1b9e2b6952c))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "R47") (unit 1))))
+  )
+  (symbol (lib_id "Device:R") (at 50.8 59.69 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid ecc639ef-b3c3-5a88-af20-63c114255893)
+    (property "Reference" "R48" (at 52.832 58.547 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10k" (at 52.832 60.833 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 50.8 59.69 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 50.8 59.69 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 8bc4186c-a5df-57d9-b734-f3ba683d5e46))
+    (pin "2" (uuid 28d14788-504f-5b80-8b5a-629e8c4fb582))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "R48") (unit 1))))
+  )
+  (symbol (lib_id "power:GND") (at 50.8 63.5 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid a2bed811-ad05-5546-bdc8-6e566571de3c)
+    (property "Reference" "#PWR199" (at 50.8 63.5 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "GND" (at 50.8 68.072 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 50.8 63.5 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 50.8 63.5 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid ba17e568-8944-5500-bf36-85b1cb5492eb))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR199") (unit 1))))
+  )
+  (symbol (lib_id "Device:Q_NMOS_GSD") (at 66.04 53.34 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 6b4f7290-e54c-5b3d-8c07-aab6d2ecaa7d)
+    (property "Reference" "Q1" (at 71.374 52.197 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "AO3422" (at 71.374 54.483 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 66.04 53.34 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 66.04 53.34 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "MPN" "AO3422" (at 66.04 53.34 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid b7156609-395c-57e8-a9da-5f238ca978f6))
+    (pin "2" (uuid 6a03c3a9-58b2-5ec8-954f-0b696baec45a))
+    (pin "3" (uuid 15c0ec5c-d3a6-53fc-99d5-8a7f150837c9))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "Q1") (unit 1))))
+  )
+  (symbol (lib_id "power:GND") (at 68.58 63.5 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 56526b6d-52df-5053-8304-5cacb288b5ae)
+    (property "Reference" "#PWR200" (at 68.58 63.5 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "GND" (at 68.58 68.072 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 68.58 63.5 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 68.58 63.5 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 11ca1b0a-5087-5c22-8619-ec4baf5d8224))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR200") (unit 1))))
+  )
+  (symbol (lib_id "Diode:SS14") (at 78.74 38.1 270) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 5403188c-05f8-5887-a125-a156cfb47501)
+    (property "Reference" "D18" (at 81.026 36.957 90)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "SS14" (at 81.026 39.243 90)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Diode_SMD:D_SMA" (at 78.74 38.1 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 78.74 38.1 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "MPN" "SS14" (at 78.74 38.1 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 74192d81-694f-5f33-bdc5-e198a5f7f711))
+    (pin "2" (uuid d2833e76-b6af-5b15-b5db-9c671b858183))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "D18") (unit 1))))
+  )
+  (symbol (lib_id "power:+24V") (at 78.74 30.48 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid a86525a1-7b17-5c56-9622-587d8bb1a1f4)
+    (property "Reference" "#PWR201" (at 78.74 30.48 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "+24V" (at 78.74 26.416 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 78.74 30.48 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 78.74 30.48 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 10ebc795-59eb-5bc2-b3c2-d8122d3eae22))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR201") (unit 1))))
+  )
+  (symbol (lib_id "Connector:Screw_Terminal_01x02") (at 104.14 36.83 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid ff36e306-65c7-563f-b120-e8b96aa7d1f4)
+    (property "Reference" "J17" (at 104.14 31.496 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "GAS_VALVE" (at 104.14 33.655 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal" (at 104.14 36.83 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 104.14 36.83 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "MPN" "Phoenix MKDS 1,5/2" (at 104.14 36.83 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 7e924f8d-8bde-5b50-aa27-ec9621a218ba))
+    (pin "2" (uuid a4f192cd-284a-5e19-bcdc-178cc90891b8))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "J17") (unit 1))))
+  )
+  (text "ROUGHING PUMP CONTACTOR (24 V coil)" (at 17.78 81.28 0)
+    (effects (font (size 2 2) (thickness 0.32) bold) (justify left bottom))
+    (uuid f13de80b-4b84-579b-91af-e8a752962e6f))
+  (text "Drives a contactor coil, not the motor" (at 17.78 84.455 0)
+    (effects (font (size 1.6 1.6)) (justify left bottom))
+    (uuid 39b788a0-c61e-5f7d-b9d7-a59ea262d5e8))
+  (hierarchical_label "PUMP_ON" (shape input) (at 27.94 111.76 180)
+    (effects (font (size 1.27 1.27)) (justify right))
+    (uuid d98d6a2d-1c12-5007-8aca-391559fbcaa5))
+  (symbol (lib_id "Device:R") (at 40.64 111.76 90) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 08e89bf0-37ba-5355-81e0-c03e711f0d2c)
+    (property "Reference" "R49" (at 40.64 107.188 90)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "100" (at 40.64 109.347 90)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 40.64 111.76 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 40.64 111.76 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 9866bddc-cae8-590e-b05a-38cf1fdb5531))
+    (pin "2" (uuid 2784c250-58a5-5c35-bf52-dd7bc9715420))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "R49") (unit 1))))
+  )
+  (symbol (lib_id "Device:R") (at 50.8 118.11 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 8df75679-f9a2-5750-b099-7f8d7cbb100b)
+    (property "Reference" "R50" (at 52.832 116.967 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10k" (at 52.832 119.253 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 50.8 118.11 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 50.8 118.11 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 984be39e-57ee-5052-b1e7-9a88868d86a8))
+    (pin "2" (uuid 6b937853-8a63-54ae-b896-cc3ca73d46ca))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "R50") (unit 1))))
+  )
+  (symbol (lib_id "power:GND") (at 50.8 121.92 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 3dca0389-951b-5e11-8fa9-5f69cb2f37be)
+    (property "Reference" "#PWR202" (at 50.8 121.92 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "GND" (at 50.8 126.492 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 50.8 121.92 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 50.8 121.92 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid f45b0dcd-35b2-5baf-b6a6-db037e0cbed9))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR202") (unit 1))))
+  )
+  (symbol (lib_id "Device:Q_NMOS_GSD") (at 66.04 111.76 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid bdf78865-af6a-5112-92c4-a2e7a4551436)
+    (property "Reference" "Q2" (at 71.374 110.617 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "AO3422" (at 71.374 112.903 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 66.04 111.76 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 66.04 111.76 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "MPN" "AO3422" (at 66.04 111.76 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 07fb125d-a1e9-5567-a1cc-b3392fbd6c1f))
+    (pin "2" (uuid a29d6c5a-fbf2-5980-a530-ecf6d4f2d157))
+    (pin "3" (uuid f2b50816-c00b-52ca-b2c7-30d0c0a555de))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "Q2") (unit 1))))
+  )
+  (symbol (lib_id "power:GND") (at 68.58 121.92 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 84080d19-4ef2-52c5-a840-4ddbdcc7c5ab)
+    (property "Reference" "#PWR203" (at 68.58 121.92 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "GND" (at 68.58 126.492 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 68.58 121.92 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 68.58 121.92 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 0bdd2779-e086-583e-af51-a99f4515a0f7))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR203") (unit 1))))
+  )
+  (symbol (lib_id "Diode:SS14") (at 78.74 96.52 270) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 1e90824d-28a1-54ae-8827-5010c141010b)
+    (property "Reference" "D19" (at 81.026 95.377 90)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "SS14" (at 81.026 97.663 90)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Diode_SMD:D_SMA" (at 78.74 96.52 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 78.74 96.52 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "MPN" "SS14" (at 78.74 96.52 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid ba4786e4-cabf-517c-bf25-8c3fd53bb9f8))
+    (pin "2" (uuid 26239322-0aea-5bee-b952-7ea14ca5d25c))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "D19") (unit 1))))
+  )
+  (symbol (lib_id "power:+24V") (at 78.74 88.9 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 447ee2b6-8e1e-51c0-8a6d-b92eb9742bfc)
+    (property "Reference" "#PWR204" (at 78.74 88.9 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "+24V" (at 78.74 84.836 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 78.74 88.9 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 78.74 88.9 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 5a9dc34f-6f18-52d2-b2ad-2e79c8785324))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR204") (unit 1))))
+  )
+  (symbol (lib_id "Connector:Screw_Terminal_01x02") (at 104.14 95.25 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 94219df9-d911-586b-b0c3-428d254716af)
+    (property "Reference" "J18" (at 104.14 89.916 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "PUMP_ON" (at 104.14 92.075 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal" (at 104.14 95.25 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 104.14 95.25 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "MPN" "Phoenix MKDS 1,5/2" (at 104.14 95.25 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid a3605f34-45c9-50d3-9c69-d013c4b6789f))
+    (pin "2" (uuid df246703-b5d4-573d-b893-ff7f6f7c2e37))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "J18") (unit 1))))
+  )
+  (text "SHUTTER (24 V)" (at 17.78 139.7 0)
+    (effects (font (size 2 2) (thickness 0.32) bold) (justify left bottom))
+    (uuid a71a628e-1cc9-5d08-a6be-46ac32416ae9))
+  (text "Low-side switch, SS14 flyback diode" (at 17.78 142.875 0)
+    (effects (font (size 1.6 1.6)) (justify left bottom))
+    (uuid 3097f42a-d5ab-5205-b4d5-b6b61dea9d75))
+  (hierarchical_label "SHUTTER" (shape input) (at 27.94 170.18 180)
+    (effects (font (size 1.27 1.27)) (justify right))
+    (uuid 2d6aaf5f-5b0e-525c-acea-4684ee8b326a))
+  (symbol (lib_id "Device:R") (at 40.64 170.18 90) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 4b75039f-460a-54ea-9fee-11283d0088a4)
+    (property "Reference" "R51" (at 40.64 165.608 90)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "100" (at 40.64 167.767 90)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 40.64 170.18 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 40.64 170.18 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 9ccca75e-abb8-5cd1-b3f3-a645f50c173e))
+    (pin "2" (uuid 3ada23f2-933d-5078-a9c8-609d60e70faa))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "R51") (unit 1))))
+  )
+  (symbol (lib_id "Device:R") (at 50.8 176.53 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid de35b2af-45c1-5b69-ae37-cb8bd66765a5)
+    (property "Reference" "R52" (at 52.832 175.387 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10k" (at 52.832 177.673 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 50.8 176.53 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 50.8 176.53 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid bc8d770a-538b-5c6c-bcdb-8d5b554a511c))
+    (pin "2" (uuid 41932cca-d02e-5d79-bd85-1e77c5784155))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "R52") (unit 1))))
+  )
+  (symbol (lib_id "power:GND") (at 50.8 180.34 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 965ddee9-4fd3-5f4b-9fd9-00dd42e55146)
+    (property "Reference" "#PWR205" (at 50.8 180.34 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "GND" (at 50.8 184.912 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 50.8 180.34 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 50.8 180.34 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 61ba5db7-ee03-5672-beaf-8391fb9246e7))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR205") (unit 1))))
+  )
+  (symbol (lib_id "Device:Q_NMOS_GSD") (at 66.04 170.18 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 91f8c7da-749c-5c14-8997-c238d8e6a973)
+    (property "Reference" "Q3" (at 71.374 169.037 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "AO3422" (at 71.374 171.323 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 66.04 170.18 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 66.04 170.18 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "MPN" "AO3422" (at 66.04 170.18 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 08e5d242-a4ca-5310-8988-56dcfdf5e60f))
+    (pin "2" (uuid 4801859f-8316-5bee-99b9-378c72cc3644))
+    (pin "3" (uuid 288901f3-f879-5ca4-8232-34d707b2be3c))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "Q3") (unit 1))))
+  )
+  (symbol (lib_id "power:GND") (at 68.58 180.34 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 8503bb77-8530-5e54-91f9-b0631b19d178)
+    (property "Reference" "#PWR206" (at 68.58 180.34 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "GND" (at 68.58 184.912 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 68.58 180.34 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 68.58 180.34 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 8ecb6fb7-48cc-5580-9a28-0af1c7fa6955))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR206") (unit 1))))
+  )
+  (symbol (lib_id "Diode:SS14") (at 78.74 154.94 270) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid d3aede8a-79be-5557-8ad1-603394eedb6c)
+    (property "Reference" "D20" (at 81.026 153.797 90)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "SS14" (at 81.026 156.083 90)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Diode_SMD:D_SMA" (at 78.74 154.94 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 78.74 154.94 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "MPN" "SS14" (at 78.74 154.94 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 9be5dd2c-7827-51d8-9934-cc12d74183a8))
+    (pin "2" (uuid 75b59cfb-9d25-5916-bf57-f1f030963682))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "D20") (unit 1))))
+  )
+  (symbol (lib_id "power:+24V") (at 78.74 147.32 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 06068486-0033-558e-8fdb-f223396f90e1)
+    (property "Reference" "#PWR207" (at 78.74 147.32 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "+24V" (at 78.74 143.256 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 78.74 147.32 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 78.74 147.32 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 31c8f0bf-c291-5e84-b33e-aff93972695f))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR207") (unit 1))))
+  )
+  (symbol (lib_id "Connector:Screw_Terminal_01x02") (at 104.14 153.67 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid d77ea3ad-5632-592c-885f-26a04df70882)
+    (property "Reference" "J19" (at 104.14 148.336 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "SHUTTER" (at 104.14 150.495 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal" (at 104.14 153.67 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 104.14 153.67 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "MPN" "Phoenix MKDS 1,5/2" (at 104.14 153.67 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid c366a5e6-e80b-53df-976e-f1c8b2e90d6c))
+    (pin "2" (uuid 1c2f3d2b-917b-5831-b6c5-f96789ba2849))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "J19") (unit 1))))
+  )
+  (text "BUZZER (5 V active)" (at 17.78 198.12 0)
+    (effects (font (size 2 2) (thickness 0.32) bold) (justify left bottom))
+    (uuid f01c2124-4f4d-5329-99a8-620bfc824171))
+  (hierarchical_label "BUZZER" (shape input) (at 27.94 228.6 180)
+    (effects (font (size 1.27 1.27)) (justify right))
+    (uuid 09e8415f-9fe5-5bfc-9e89-db959bb7a3a2))
+  (symbol (lib_id "Device:R") (at 40.64 228.6 90) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 8a178669-4816-58af-9f55-63e649638857)
+    (property "Reference" "R53" (at 40.64 224.028 90)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1k" (at 40.64 226.187 90)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 40.64 228.6 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 40.64 228.6 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 4cc3a7bc-63dd-5bdf-b529-e72323e82f43))
+    (pin "2" (uuid 842b8a83-7ab3-5952-b0e7-c3fbde49617a))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "R53") (unit 1))))
+  )
+  (symbol (lib_id "Device:R") (at 50.8 234.95 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid ece9f7a3-c6d2-5018-a9e2-bdf703b02bba)
+    (property "Reference" "R54" (at 52.832 233.807 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10k" (at 52.832 236.093 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 50.8 234.95 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 50.8 234.95 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 72eddb00-8922-5e9f-a8a1-7c89604894bd))
+    (pin "2" (uuid c2dc344b-bb65-5a80-b4fd-e03ca6ad2d44))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "R54") (unit 1))))
+  )
+  (symbol (lib_id "power:GND") (at 50.8 238.76 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 76cdc30a-ed7d-5179-87a4-592ed4743a19)
+    (property "Reference" "#PWR208" (at 50.8 238.76 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "GND" (at 50.8 243.332 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 50.8 238.76 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 50.8 238.76 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 4c723046-ca50-565e-b571-a1f94c215abc))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR208") (unit 1))))
+  )
+  (symbol (lib_id "Transistor_BJT:BC817") (at 66.04 228.6 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 502e3cb8-5c55-574c-b07c-1ae97c7a759c)
+    (property "Reference" "Q4" (at 71.12 227.457 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "BC817" (at 71.12 229.743 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 66.04 228.6 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 66.04 228.6 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "MPN" "BC817-40" (at 66.04 228.6 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 90224d03-8551-57a5-a70b-4f96656ca781))
+    (pin "2" (uuid c965237f-d4cb-5521-9e85-edd11fb819a4))
+    (pin "3" (uuid 7d68ddf9-262a-59ce-aef7-8e7e17c4e4f5))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "Q4") (unit 1))))
+  )
+  (symbol (lib_id "power:GND") (at 68.58 238.76 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 9f64cc93-6ec9-5cd6-833a-973fb59ba725)
+    (property "Reference" "#PWR209" (at 68.58 238.76 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "GND" (at 68.58 243.332 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 68.58 238.76 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 68.58 238.76 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 0c62896e-9435-5f22-b038-a437436c144a))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR209") (unit 1))))
+  )
+  (symbol (lib_id "Device:Buzzer") (at 81.28 210.82 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid a91c208c-59fc-5a89-8a26-c80af03c9050)
+    (property "Reference" "BZ1" (at 86.36 209.677 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "5V active" (at 86.36 211.963 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Buzzer_Beeper:Buzzer_12x9.5RM7.6" (at 81.28 210.82 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 81.28 210.82 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid b0ba7ec2-86e4-59ab-976c-1472681ba7e2))
+    (pin "2" (uuid 54948b23-9f9a-53e8-928f-f70460eba7ac))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "BZ1") (unit 1))))
+  )
+  (symbol (lib_id "power:+5V") (at 68.58 204.47 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid b76f59e3-a845-565d-8741-bd11dc9bf63c)
+    (property "Reference" "#PWR210" (at 68.58 204.47 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "+5V" (at 68.58 200.406 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 68.58 204.47 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 68.58 204.47 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 2ca1bd30-e640-527b-add8-0db81345cbdc))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR210") (unit 1))))
+  )
+  (symbol (lib_id "Diode:1N4148W") (at 53.34 210.82 270) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid ae91cc62-0c1d-5182-81c4-dc54e95d9e28)
+    (property "Reference" "D21" (at 55.626 209.677 90)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "1N4148W" (at 55.626 211.963 90)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Diode_SMD:D_SOD-123" (at 53.34 210.82 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 53.34 210.82 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "MPN" "1N4148W" (at 53.34 210.82 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 78f5f510-c1f7-5dc3-b784-98e9b704c8ef))
+    (pin "2" (uuid 04df2a18-c8bc-5327-a8e3-d9fa9e5ef078))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "D21") (unit 1))))
+  )
+  (text "PLASMA SUPPLY ENABLE (hardwired interlock)" (at 208.28 22.86 0)
+    (effects (font (size 2 2) (thickness 0.32) bold) (justify left bottom))
+    (uuid c9fd6a16-d96c-584e-a961-82d344470f46))
+  (text "The relay coil is fed from the interlock chain, so any open contact drops the enable\neven if firmware is stopped. The MCU can only add an OFF, never override the chain." (at 208.28 29.845 0)
+    (effects (font (size 1.6 1.6)) (justify left bottom))
+    (uuid fda002a2-2417-5125-b543-b2ac4f5e6b6b))
+  (hierarchical_label "PSU_EN" (shape input) (at 218.44 63.5 180)
+    (effects (font (size 1.27 1.27)) (justify right))
+    (uuid 7183c307-c2ab-5a02-beeb-5ef3cb6d49ee))
+  (symbol (lib_id "Device:R") (at 231.14 63.5 90) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid b04606f6-983a-5ef3-9840-9a4f1690bb26)
+    (property "Reference" "R55" (at 231.14 58.928 90)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "100" (at 231.14 61.087 90)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 231.14 63.5 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 231.14 63.5 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 1c80b28c-e61e-5cb5-aad9-6abac8d3d666))
+    (pin "2" (uuid 5175afd8-6b83-5f3f-b3b9-339e9feabbd0))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "R55") (unit 1))))
+  )
+  (symbol (lib_id "Device:R") (at 241.3 69.85 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid a5a6b688-b599-5496-88f0-e076fd07d423)
+    (property "Reference" "R56" (at 243.332 68.707 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10k" (at 243.332 70.993 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 241.3 69.85 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 241.3 69.85 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 8fa905df-0b21-5b8e-9429-6e7eeb21f4b3))
+    (pin "2" (uuid 80b8549e-20d1-550b-8748-4208dc286ed0))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "R56") (unit 1))))
+  )
+  (symbol (lib_id "power:GND") (at 241.3 73.66 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid e3d96bb7-ec0c-52ac-a7d8-c638dce8dc34)
+    (property "Reference" "#PWR211" (at 241.3 73.66 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "GND" (at 241.3 78.232 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 241.3 73.66 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 241.3 73.66 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid f9e47ffe-7f9c-5d4d-86b0-815d4fd42005))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR211") (unit 1))))
+  )
+  (symbol (lib_id "Device:Q_NMOS_GSD") (at 256.54 63.5 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 842bdfad-210a-551e-8db9-421f6efdea13)
+    (property "Reference" "Q5" (at 261.874 62.357 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "AO3422" (at 261.874 64.643 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 256.54 63.5 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 256.54 63.5 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "MPN" "AO3422" (at 256.54 63.5 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid cf7b0b79-cb43-55d8-9d09-c3a18bfc865b))
+    (pin "2" (uuid f0c48133-8009-5f00-87b0-a5890213ce35))
+    (pin "3" (uuid 3cb15aa5-da3a-5868-a527-213f8b0cc377))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "Q5") (unit 1))))
+  )
+  (symbol (lib_id "power:GND") (at 259.08 73.66 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid b8a552b0-d455-5a99-b36f-05da407be788)
+    (property "Reference" "#PWR212" (at 259.08 73.66 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "GND" (at 259.08 78.232 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 259.08 73.66 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 259.08 73.66 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid b157cc92-8bbd-52d4-89d3-709fc569881b))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR212") (unit 1))))
+  )
+  (symbol (lib_id "Relay:G5LE-1") (at 284.48 45.72 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 273537c1-647d-5ab1-b86c-edb74a873889)
+    (property "Reference" "K1" (at 296.545 46.99 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "G5LE-1 24VDC" (at 296.545 49.276 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Relay_THT:Relay_SPDT_Omron-G5LE-1" (at 284.48 45.72 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 284.48 45.72 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "MPN" "G5LE-1 DC24" (at 284.48 45.72 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 14d58854-1f22-5d47-be30-ef05331caf9e))
+    (pin "2" (uuid 51bcc6be-b056-5144-8cdc-3ad0d2d3f9bc))
+    (pin "3" (uuid fa99c462-1daa-50e1-89aa-5409758046c4))
+    (pin "4" (uuid b4d7fd6e-877a-5094-8a4b-0b436097f267))
+    (pin "5" (uuid 4c2fa959-1893-52cf-856c-6bab21188008))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "K1") (unit 1))))
+  )
+  (hierarchical_label "CHAIN_24V" (shape input) (at 241.3 34.29 180)
+    (effects (font (size 1.27 1.27)) (justify right))
+    (uuid 6ef30620-71b2-5c52-9fac-ba36dc6785ab))
+  (symbol (lib_id "Diode:SS14") (at 264.16 44.45 270) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid ecfa9750-a06a-50f3-be21-92432406d539)
+    (property "Reference" "D22" (at 266.446 43.307 90)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "SS14" (at 266.446 45.593 90)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Diode_SMD:D_SMA" (at 264.16 44.45 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 264.16 44.45 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "MPN" "SS14" (at 264.16 44.45 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 2ab3ca43-02fa-5371-9125-489b86585706))
+    (pin "2" (uuid 65d6351a-cd54-5144-9c6f-11e3f4a7fd2e))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "D22") (unit 1))))
+  )
+  (no_connect (at 287.02 38.1) (uuid baf28d20-436c-59d3-b701-afe14d64b360))
+  (symbol (lib_id "Connector:Screw_Terminal_01x02") (at 327.66 44.45 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid f940cb94-4dd2-57af-afaf-5b88a3e99c59)
+    (property "Reference" "J20" (at 327.66 39.116 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "PSU_ENABLE" (at 327.66 41.275 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal" (at 327.66 44.45 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 327.66 44.45 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "MPN" "Phoenix MKDS 1,5/2" (at 327.66 44.45 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 52257031-3281-5e4a-8c7e-b2ce14b880aa))
+    (pin "2" (uuid 22a64b8a-fc95-5b6c-b2a9-0901848feffd))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "J20") (unit 1))))
+  )
+  (text "Dry contact" (at 325.12 54.61 0)
+    (effects (font (size 1.6 1.6)) (justify left bottom))
+    (uuid 64d5093a-25dc-52e0-a3c0-9eaae5c9afd5))
+  (text "STATUS LEDS" (at 208.28 96.52 0)
+    (effects (font (size 2 2) (thickness 0.32) bold) (justify left bottom))
+    (uuid ad2e0ad4-0265-58ac-bd15-8abe7d2d683a))
+  (hierarchical_label "LED_RUN" (shape input) (at 223.52 106.68 180)
+    (effects (font (size 1.27 1.27)) (justify right))
+    (uuid a85ec40a-5647-55da-ac1d-3aa774b625e9))
+  (symbol (lib_id "Device:R") (at 238.76 106.68 90) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid cc81de46-d16e-5792-9fc6-55d5e542bdbe)
+    (property "Reference" "R57" (at 238.76 102.108 90)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1k" (at 238.76 104.267 90)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 238.76 106.68 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 238.76 106.68 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid bc6b3fca-6a39-56e0-ac00-6cde348a15a3))
+    (pin "2" (uuid 691fa9a3-3f33-5d9a-8062-7f244f9fe386))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "R57") (unit 1))))
+  )
+  (symbol (lib_id "Device:LED") (at 256.54 106.68 180) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid ed9488e3-fc25-51cc-9784-a7879cc7cce8)
+    (property "Reference" "LED2" (at 256.54 101.092 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "RUN" (at 256.54 103.251 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric" (at 256.54 106.68 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 256.54 106.68 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 63f870ee-2547-5d94-bcee-165e9975d446))
+    (pin "2" (uuid 277b5f17-5a44-5dc8-933e-e392d36f3dbd))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "LED2") (unit 1))))
+  )
+  (symbol (lib_id "power:GND") (at 269.24 107.95 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 1fea83ef-d4b1-5aee-8674-ddd236823f13)
+    (property "Reference" "#PWR213" (at 269.24 107.95 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "GND" (at 269.24 112.522 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 269.24 107.95 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 269.24 107.95 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 001567ec-6811-5e94-8ad2-28a8929bc610))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR213") (unit 1))))
+  )
+  (hierarchical_label "LED_FAULT" (shape input) (at 223.52 120.65 180)
+    (effects (font (size 1.27 1.27)) (justify right))
+    (uuid 035032bf-aef3-5fa2-b6cd-fb42f6da921f))
+  (symbol (lib_id "Device:R") (at 238.76 120.65 90) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 86526e6f-0dd0-5b92-8966-a115421a15e9)
+    (property "Reference" "R58" (at 238.76 116.078 90)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1k" (at 238.76 118.237 90)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 238.76 120.65 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 238.76 120.65 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid faeead2e-2c60-5327-912d-8cde8e702ab7))
+    (pin "2" (uuid c5412b24-6072-5114-9b0a-74e99953c6c5))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "R58") (unit 1))))
+  )
+  (symbol (lib_id "Device:LED") (at 256.54 120.65 180) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid f9d8fdb2-b64f-57b8-867d-171bf16ae6cd)
+    (property "Reference" "LED3" (at 256.54 115.062 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "FAULT" (at 256.54 117.221 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric" (at 256.54 120.65 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 256.54 120.65 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 8c48d460-a540-56f6-869c-c1da8ccc1c90))
+    (pin "2" (uuid b3c455c3-2efd-5365-a7f3-b8f2da142a3e))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "LED3") (unit 1))))
+  )
+  (symbol (lib_id "power:GND") (at 269.24 121.92 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid d6db9458-6efa-5878-baed-1c1abec8505b)
+    (property "Reference" "#PWR214" (at 269.24 121.92 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "GND" (at 269.24 126.492 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 269.24 121.92 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 269.24 121.92 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 86de4123-b897-55df-baaf-8b248487447d))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR214") (unit 1))))
+  )
+  (hierarchical_label "LED_COMMS" (shape input) (at 223.52 134.62 180)
+    (effects (font (size 1.27 1.27)) (justify right))
+    (uuid 895fad3b-a9dd-58ad-9470-bf6a8e67bb42))
+  (symbol (lib_id "Device:R") (at 238.76 134.62 90) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 0c1e22a4-29b9-59bf-9ebd-edabb04bad11)
+    (property "Reference" "R59" (at 238.76 130.048 90)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1k" (at 238.76 132.207 90)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 238.76 134.62 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 238.76 134.62 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid e844bbb9-65b0-5bd5-809f-955c894bae6b))
+    (pin "2" (uuid 15f8adc6-7dbf-5c0e-bb24-b2e9ef919eaa))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "R59") (unit 1))))
+  )
+  (symbol (lib_id "Device:LED") (at 256.54 134.62 180) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 81119e67-b48c-595c-a0e3-772c5ee3c97c)
+    (property "Reference" "LED4" (at 256.54 129.032 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "COMMS" (at 256.54 131.191 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric" (at 256.54 134.62 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 256.54 134.62 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid eac68972-767b-5462-b6c8-e2648fa4cd2d))
+    (pin "2" (uuid 10e62c4f-5ba7-533c-9900-620d0a53e0d6))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "LED4") (unit 1))))
+  )
+  (symbol (lib_id "power:GND") (at 269.24 135.89 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 9ebfe8c2-39fd-54f6-893e-e52dc5850580)
+    (property "Reference" "#PWR215" (at 269.24 135.89 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "GND" (at 269.24 140.462 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 269.24 135.89 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 269.24 135.89 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid a3086b40-cbb9-5cf5-8ee6-dbd7e9ec2756))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR215") (unit 1))))
+  )
+  (text "USER BUTTON" (at 208.28 154.94 0)
+    (effects (font (size 2 2) (thickness 0.32) bold) (justify left bottom))
+    (uuid 34c4625a-bfda-51d8-b66e-06c1cbaa4471))
+  (hierarchical_label "USER_BTN" (shape output) (at 223.52 170.18 180)
+    (effects (font (size 1.27 1.27)) (justify right))
+    (uuid 1432eb53-ba29-5f92-9db7-2e06f0fa0d2d))
+  (symbol (lib_id "Device:R") (at 236.22 163.83 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 05fb4698-89d4-5bbf-af4d-db5835b5d044)
+    (property "Reference" "R60" (at 238.252 162.687 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10k" (at 238.252 164.973 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 236.22 163.83 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 236.22 163.83 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 14cbaa8a-92f0-5a7a-bba9-bc74e952a44d))
+    (pin "2" (uuid f5d43398-b025-50fd-aa5d-42eb317771e6))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "R60") (unit 1))))
+  )
+  (symbol (lib_id "power:+3.3V") (at 236.22 160.02 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid fc7ed396-63cb-59df-9d7e-0383d05db5a0)
+    (property "Reference" "#PWR216" (at 236.22 160.02 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "+3.3V" (at 236.22 155.956 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 236.22 160.02 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 236.22 160.02 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 38da7504-76b4-5e6d-ba10-4c48eba02ff7))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR216") (unit 1))))
+  )
+  (symbol (lib_id "Device:C") (at 246.38 176.53 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 775e71e5-8651-5e28-a93e-557db3b4f9a3)
+    (property "Reference" "C34" (at 249.428 175.26 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "100nF" (at 249.428 177.8 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 246.38 176.53 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 246.38 176.53 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid cf7e03e6-efb8-58fb-8d23-934b3d428633))
+    (pin "2" (uuid 8df81110-e1be-5a35-8b78-fce903b8c1a7))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "C34") (unit 1))))
+  )
+  (symbol (lib_id "power:GND") (at 246.38 180.34 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 39b9437e-a5c7-51f2-a567-10780fd9121a)
+    (property "Reference" "#PWR217" (at 246.38 180.34 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "GND" (at 246.38 184.912 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 246.38 180.34 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 246.38 180.34 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 7d0f6db7-16b7-53e0-802d-78aeb15c2760))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR217") (unit 1))))
+  )
+  (symbol (lib_id "Switch:SW_Push") (at 266.7 176.53 90) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 4579d21e-efc0-510f-8c03-6cf00e6dd3d2)
+    (property "Reference" "SW2" (at 270.51 175.26 90)
+      (effects (font (size 1.27 1.27)) (justify right)))
+    (property "Value" "USER" (at 270.51 177.8 90)
+      (effects (font (size 1.27 1.27)) (justify right)))
+    (property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342" (at 266.7 176.53 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 266.7 176.53 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid baf60792-fff0-5185-be50-3cdaf55fca19))
+    (pin "2" (uuid eee942f6-7183-519d-8357-1b195359c42d))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "SW2") (unit 1))))
+  )
+  (symbol (lib_id "power:GND") (at 266.7 181.61 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid b5f2c959-fcc0-5171-b34f-fc6ef48e0a97)
+    (property "Reference" "#PWR218" (at 266.7 181.61 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "GND" (at 266.7 186.182 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 266.7 181.61 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 266.7 181.61 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 74535649-a282-5134-a0c4-4ebaa81ffa93))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR218") (unit 1))))
+  )
+  (text "DISPLAY (UART HMI)" (at 208.28 195.58 0)
+    (effects (font (size 2 2) (thickness 0.32) bold) (justify left bottom))
+    (uuid 60c3811c-a700-5ec0-b228-feb2f87c28d2))
+  (text "5 V supply. Check your display voltage first." (at 208.28 198.755 0)
+    (effects (font (size 1.6 1.6)) (justify left bottom))
+    (uuid 1f91619e-0562-5b2e-bb7a-c6456d42eea1))
+  (symbol (lib_id "Connector_Generic:Conn_01x04") (at 269.24 210.82 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 8133f81d-ab25-5455-818e-05d5f7c12a90)
+    (property "Reference" "J21" (at 269.24 203.2 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "DISPLAY" (at 269.24 205.486 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical" (at 269.24 210.82 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 269.24 210.82 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid ed83ab83-2194-50f5-a1c9-63d4c1465f5b))
+    (pin "2" (uuid 782c9971-7410-5490-9e14-e715b6e332fc))
+    (pin "3" (uuid fb2b815c-7506-53d8-860b-49f58b01eecf))
+    (pin "4" (uuid 38abfe93-0256-59ab-9f45-000d253a2896))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "J21") (unit 1))))
+  )
+  (symbol (lib_id "power:+5V") (at 254 207.01 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid da8c8c1f-a026-563d-bec9-c31a94bd731e)
+    (property "Reference" "#PWR219" (at 254 207.01 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "+5V" (at 254 202.946 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 254 207.01 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 254 207.01 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid bd272db0-e84f-59f0-be70-5def21721afb))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR219") (unit 1))))
+  )
+  (hierarchical_label "DISP_TX" (shape input) (at 223.52 210.82 180)
+    (effects (font (size 1.27 1.27)) (justify right))
+    (uuid ae1bd7d6-5b32-525a-9fc5-1614531502e4))
+  (hierarchical_label "DISP_RX" (shape output) (at 223.52 213.36 180)
+    (effects (font (size 1.27 1.27)) (justify right))
+    (uuid e916eb97-0793-5244-9254-6dd2eb479836))
+  (symbol (lib_id "power:GND") (at 254 218.44 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 79e6167c-b45f-57ac-b6e4-816792e2a3cf)
+    (property "Reference" "#PWR220" (at 254 218.44 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "GND" (at 254 223.012 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 254 218.44 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 254 218.44 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid 8bbc37a9-4102-5a67-95f3-0abfe95bf973))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "#PWR220") (unit 1))))
+  )
+  (text "MOUNTING (M3)" (at 304.8 180.34 0)
+    (effects (font (size 2 2) (thickness 0.32) bold) (justify left bottom))
+    (uuid e0e5cbfc-f235-59ea-b83b-c06ce82402a7))
+  (symbol (lib_id "Mechanical:MountingHole") (at 309.88 190.5 0) (unit 1)
+    (in_bom no) (on_board yes) (dnp no)
+    (uuid 948edec9-5411-54eb-8cdc-ea2865abac60)
+    (property "Reference" "H1" (at 309.88 185.42 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "M3" (at 309.88 194.818 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 309.88 190.5 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 309.88 190.5 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "H1") (unit 1))))
+  )
+  (symbol (lib_id "Mechanical:MountingHole") (at 325.12 190.5 0) (unit 1)
+    (in_bom no) (on_board yes) (dnp no)
+    (uuid c6ba28cf-8310-58b0-a256-fc8e63f6f466)
+    (property "Reference" "H2" (at 325.12 185.42 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "M3" (at 325.12 194.818 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 325.12 190.5 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 325.12 190.5 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "H2") (unit 1))))
+  )
+  (symbol (lib_id "Mechanical:MountingHole") (at 340.36 190.5 0) (unit 1)
+    (in_bom no) (on_board yes) (dnp no)
+    (uuid dc324476-a061-540e-bc59-21ba0e9d1b2a)
+    (property "Reference" "H3" (at 340.36 185.42 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "M3" (at 340.36 194.818 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 340.36 190.5 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 340.36 190.5 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "H3") (unit 1))))
+  )
+  (symbol (lib_id "Mechanical:MountingHole") (at 355.6 190.5 0) (unit 1)
+    (in_bom no) (on_board yes) (dnp no)
+    (uuid bafba1eb-d5de-5758-94b6-7af8124c5fc5)
+    (property "Reference" "H4" (at 355.6 185.42 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "M3" (at 355.6 194.818 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 355.6 190.5 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 355.6 190.5 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances (project "Sputtering_Controller" (path "/80a5eb78-fff6-412e-8003-8c519e7d1190/5b7d7ad2-a2ca-4270-98ca-fd626a747243" (reference "H4") (unit 1))))
+  )
+  (text "AO3422 is fully rated at 2.5 V gate drive,\nso it switches properly from the 3.3 V MCU.\nTotal 24 V load must stay under the 1.1 A fuse." (at 304.8 218.44 0)
+    (effects (font (size 1.6 1.6)) (justify left bottom))
+    (uuid 6065130e-44de-5ecd-bf49-a22efcc04f54))
+)
